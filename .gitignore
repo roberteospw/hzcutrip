@@ -1,0 +1,33 @@
+# 依赖
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# 构建产物
+dist/
+build/
+*.min.js
+*.min.css
+
+# 环境与配置
+.env
+.env.*
+backend/config/local.py
+
+# 运行与上传
+uploads/
+logs/
+*.log
+*.sqlite3
+
+# 编辑器与系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 文档临时文件
+~$*.docx
+~$*.pptx
