@@ -21,6 +21,8 @@ uploads/
 logs/
 *.log
 *.sqlite3
+*.db
+backend/data.db
 
 # 编辑器与系统
 .idea/
