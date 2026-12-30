@@ -33,3 +33,6 @@ Thumbs.db
 # 文档临时文件
 ~$*.docx
 ~$*.pptx
+
+# 临时提取/构建目录
+_gb_tmp/
